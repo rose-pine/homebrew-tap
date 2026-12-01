@@ -1,8 +1,8 @@
 class Bloom < Formula
   desc "Generate Rosé Pine themes"
   homepage "https://github.com/rose-pine/rose-pine-bloom"
-  url "https://github.com/rose-pine/rose-pine-bloom/archive/refs/tags/v4.0.0.tar.gz"
-  sha256 "9bf63c1aa95375542c8292fa6149ff4dda1dcefdae8ab6589f764c99c0164788"
+  url "https://github.com/rose-pine/rose-pine-bloom/archive/refs/tags/v4.1.0.tar.gz"
+  sha256 "2d2bcba46630ea2593358f89cf590708f22ea5d4468b23336d72820ed4d13ccc"
   license "MIT"
 
   depends_on "go" => :build
